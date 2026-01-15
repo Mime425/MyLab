@@ -1,0 +1,4 @@
+C:\Users\MD. Monir\source\repos\firstlab1\obj\Debug\net9.0\firstlab1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MD. Monir\source\repos\firstlab1\obj\Debug\net9.0\firstlab1.AssemblyInfoInputs.cache
+C:\Users\MD. Monir\source\repos\firstlab1\obj\Debug\net9.0\firstlab1.AssemblyInfo.cs
+C:\Users\MD. Monir\source\repos\firstlab1\obj\Debug\net9.0\firstlab1.csproj.CoreCompileInputs.cache
